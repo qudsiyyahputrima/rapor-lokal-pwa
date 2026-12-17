@@ -1,0 +1,12 @@
+
+{
+  "name": "RAPOR LOKAL",
+  "short_name": "RAPOR LOKAL",
+  "description": "Aplikasi Pengelolaan Rapor MA Qudsiyyah Putri",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f6f8",
+  "theme_color": "#795548"
+}
